@@ -20,8 +20,8 @@ A real-time AI-based system to detect helmet violations using YOLOv8 and OpenCV.
 
 1.  Clone the repository:
     ```bash
-    git clone <repository_url>
-    cd helmet_detection
+    git clone https://github.com/Midhun-gg/Helmet_detection.git
+    cd Helmet_detection
     ```
 2.  Install dependencies:
     ```bash
