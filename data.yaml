@@ -1,0 +1,8 @@
+path: Helmet-detection-2 # dataset root dir
+train: train/images # train images (relative to 'path')
+val: valid/images # val images (relative to 'path')
+
+# Classes
+names:
+  0: Helmet
+  1: No-Helmet
