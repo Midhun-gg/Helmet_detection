@@ -3,6 +3,8 @@ opencv-python
 torch
 torchvision
 torchaudio
+torchmetrics
 numpy
 PyYAML
 tqdm
+pillow
